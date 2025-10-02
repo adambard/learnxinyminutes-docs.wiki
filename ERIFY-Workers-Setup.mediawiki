@@ -1,0 +1,9 @@
+# ERIFY Workers SDK Guide
+
+Welcome to the ERIFY™ Workers SDK documentation.  
+No limits. Just legacy. ⚡🔥
+
+## Features
+- 🚀 Fast deployments with Wrangler
+- 🔑 Secure secrets management
+- 📚 D1, KV, R2, and Durable Objects support
