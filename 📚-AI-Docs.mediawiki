@@ -1,0 +1,18 @@
+# 📚 ERIFY AI Docs
+
+Immortal knowledge base for ERIFYBOT + ecosystem.  
+
+---
+
+## 🔥 Crown Symbols
+- 💎 Diamond → Eternal value  
+- 🐧 Penguin → Silent discipline  
+- 🚀 Rocket → Expansion  
+
+---
+
+## Sections
+- **Projects** — Backlogs + Planning  
+- **Commands** — Slash commands + embeds  
+- **Roadmap** — Milestones (v0.2.0 → v1.0.0)  
+- **Archive** — Sealed records  
